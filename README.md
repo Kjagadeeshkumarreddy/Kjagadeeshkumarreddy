@@ -134,16 +134,6 @@ Prediction ML ██████████████░░░░ 80%
 
 ---
 
-## 🏆 ACHIEVEMENTS & TROPHIES
-
-<div align="center">
-
-![](https://github-profile-trophy.vercel.app/?username=Kjagadeeshkumarreddy&theme=neon&no-frame=true&margin-w=15&column=4&row=2)
-
-</div>
-
----
-
 ## 🔥 CONTRIBUTION STREAK
 
 <div align="center">
@@ -331,19 +321,15 @@ Goals for 2026:
   <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </a>
 
-<a href="https://linkedin.com/in/kjagadeeshkumarreddy">
+<a href="https://www.linkedin.com/in/jagadeesh71/">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
 
-<a href="https://twitter.com/kjagadeeshkumar">
-  <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter">
-</a>
-
-<a href="mailto:your-email@example.com">
+<a href="mailto:jagadeeshreddykonda55@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
 </a>
 
-<a href="https://yourportfolio.com">
+<a href="https://portfolio-silk-ten-56.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
 </a>
 
