@@ -9,10 +9,10 @@
   <a href="https://github.com/Kjagadeeshkumarreddy">
     <img src="https://img.shields.io/badge/GitHub-Follow-00FF88?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
-  <a href="https://linkedin.com/in/kjagadeeshkumarreddy">
+  <a href="https://www.linkedin.com/in/jagadeesh71/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="mailto:your-email@example.com">
+  <a href="mailto:jagadeeshreddykonda55@gmial.com">
     <img src="https://img.shields.io/badge/Email-Contact-FF0000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
 </div>
