@@ -1,399 +1,199 @@
 <div align="center">
-  
-  <!-- Main Animated Banner -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=48&duration=3000&pause=1000&color=00FF88&center=true&vCenter=true&width=800&lines=Welcome+to+my+GitHub+🚀;Full+Stack+Developer;AI%2FML+Engineer;Data+Science+Enthusiast;Let's+Build+Something+Amazing" alt="Typing Animation" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Jagadeesh%20Kumar%20Reddy&fontSize=46&fontAlignY=38&color=0:8B5CF6,100:06B6D4&fontColor=FFFFFF&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%2FML%20Engineer&descAlignY=58&descSize=18&animation=fadeIn" alt="Jagadeesh Kumar Reddy" />
+</div>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=06B6D4&center=true&vCenter=true&width=650&lines=AI+Engineer+%40+Medsnap;Building+useful+AI+and+full-stack+products;Turning+ideas+into+working+software;Always+learning.+Always+building." alt="AI Engineer at Medsnap | Building useful software | Always learning and building" />
+</div>
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kjagadeeshkumarreddy)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jagadeesh71/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-silk-ten-56.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-Let's%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jagadeeshreddykonda55@gmail.com)
 
 </div>
 
 <div align="center">
-  <a href="https://github.com/Kjagadeeshkumarreddy">
-    <img src="https://img.shields.io/badge/GitHub-Follow-00FF88?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://www.linkedin.com/in/jagadeesh71/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:jagadeeshreddykonda55@gmial.com">
-    <img src="https://img.shields.io/badge/Email-Contact-FF0000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
+
+**AI Engineer at Medsnap** · **Full-stack builder** · **India**
+
 </div>
 
 ---
 
-## 🎯 ABOUT ME
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" width="32" /> A little about me
 
-<table align="center" width="100%">
+I am currently working as an **AI Engineer at Medsnap**. I enjoy turning real-world problems into useful AI and software products, from shaping the idea and building the experience to making the system work reliably.
+
+- **Currently building:** AI-powered products at Medsnap
+- **Currently exploring:** advanced LLM applications, RAG architectures, and cloud deployment
+- **I enjoy:** turning messy datasets and ideas into useful, understandable products
+- **Working toward:** production-ready AI systems and meaningful open-source contributions
+- **Based in:** India
+
+<details>
+<summary><b>🎯 My 2026 build goals</b></summary>
+
+- Ship polished AI applications end to end
+- Master LLM fine-tuning and production deployment
+- Contribute regularly to open source
+- Write clear technical articles and tutorials
+
+</details>
+
+---
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Rocket.png" width="32" /> Featured work
+
+<table>
   <tr>
-    <td width="50%">
-      <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-006d-b24efdf830b7.gif" width="300" alt="Developer">
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Kjagadeeshkumarreddy/meetflow">🌐 MeetFlow</a></h3>
+      <p>A seamless team collaboration platform for bringing meetings and project workflows together.</p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+      </p>
     </td>
-    <td width="50%">
-      
-```yaml
-🎓 Education: Continuous Learning
-💻 Specialization: Full Stack & AI/ML
-🌍 Location: India
-⚡ Passion: Building Scalable Solutions
-🎮 Hobby: Debugging & Problem Solving
-📚 Currently: Mastering Advanced ML
-🚀 Goal: Impact through Technology
-```
-      
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Kjagadeeshkumarreddy/Team-Task-Manager">📋 Team Task Manager</a></h3>
+      <p>A role-based project management application for organizing work and keeping teams aligned.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Kjagadeeshkumarreddy/chatbot-with-history">🤖 AI Chatbot</a></h3>
+      <p>A conversational AI experience with persistent memory and Streamlit-powered interaction.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Kjagadeeshkumarreddy/ask-about-any-website-rag-project">🔍 RAG Website Assistant</a></h3>
+      <p>An advanced retrieval system that turns website knowledge into contextual answers.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/NLP-FF9800?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Kjagadeeshkumarreddy/mlproject">🧠 End-to-End ML Pipeline</a></h3>
+      <p>A complete machine-learning workflow from data preparation and training to evaluation.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Jupyter-F37726?style=flat-square&logo=jupyter&logoColor=white" />
+        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Kjagadeeshkumarreddy/predictForestFires">🌲 Forest Fire Prediction</a></h3>
+      <p>A predictive analytics project for estimating fire risk using environmental data.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Analytics-16A34A?style=flat-square" />
+      </p>
     </td>
   </tr>
 </table>
 
----
+<details>
+<summary><b>🗂️ Explore more projects</b></summary>
 
-## 🔥 DYNAMIC STATS
+- 🌍 **Web:** Currency Converter, Post Generator, Todo Application, Online Store Demo
+- 🤖 **AI & Data:** Data Analysis, NLP experiments, and end-to-end machine-learning workflows
+- 🎮 **Utilities & Games:** QR Code Generator, Color Generator, Rock Paper Scissors
+- 🧩 **Computer Science:** DSA and problem-solving projects
 
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api?username=Kjagadeeshkumarreddy&theme=neon&show_icons=true&hide_border=true&count_private=true&bg_color=0a0e27&text_color=00FF88&icon_color=00FF88&title_color=FF00FF&hide=prs)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Kjagadeeshkumarreddy&theme=neon&layout=donut&hide_border=true&bg_color=0a0e27&text_color=00FF88&title_color=FF00FF)
-
-</div>
+</details>
 
 ---
 
-## ⚡ SKILL MATRIX
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="32" /> Technology toolbox
 
 <div align="center">
 
-### 🎯 LANGUAGES
-```
-JavaScript    ████████████████░░ 90%
-Python        ███████████████░░░ 85%
-TypeScript    ██████████████░░░░ 80%
-Java          █████████████░░░░░ 75%
-HTML/CSS      █████████████████░ 95%
-```
-
-### 🛠️ FRAMEWORKS & TOOLS
-```
-React         ███████████████░░░ 85%
-Node.js       ██████████████░░░░ 80%
-Streamlit     █████████████░░░░░ 75%
-MongoDB       ██████████████░░░░ 80%
-TensorFlow    ████████████░░░░░░ 70%
-```
-
-### 🧠 AI/ML SKILLS
-```
-Machine Learn ██████████████░░░░ 80%
-Data Science  ███████████████░░░ 85%
-NLP/RAG       █████████░░░░░░░░░ 60%
-Deep Learning █████████░░░░░░░░░ 60%
-Prediction ML ██████████████░░░░ 80%
-```
-
-</div>
-
----
-
-## 🎨 TECH STACK SHOWCASE
-
-<div align="center">
-
-### 💬 LANGUAGES
+### Languages & frontend
 <div>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,java,html,css,cpp" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
 </div>
 
-### 🖼️ FRONTEND & FRAMEWORKS
-<div>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,nextjs,tailwind" />
+### Frameworks & backend
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind&perline=5" />
+
+### Data, AI & tools
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,mongodb,mysql,postgresql,git,github,vscode,figma&perline=10" />
+
 </div>
 
-### 🗄️ BACKEND & DATABASES
-<div>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,express" />
-</div>
+<details>
+<summary><b>More details about my stack</b></summary>
 
-### 🤖 AI/ML & DATA
-<div>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,jupyter" />
-</div>
+| Area | Tools |
+|---|---|
+| Web development | JavaScript, TypeScript, React, Next.js, Node.js, Express |
+| Machine learning | Python, TensorFlow, PyTorch, scikit-learn, Jupyter |
+| Data & NLP | Pandas, NumPy, RAG, LLM application development |
+| Databases | MongoDB, MySQL, PostgreSQL |
+| Workflow | Git, GitHub, VS Code, Figma |
 
-### 📦 TOOLS & PLATFORMS
-<div>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
-</div>
+</details>
+
+---
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="32" /> GitHub activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Kjagadeeshkumarreddy&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Kjagadeeshkumarreddy&show_icons=true&hide_border=true&theme=default&include_all_commits=true&count_private=true" alt="GitHub stats" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Kjagadeeshkumarreddy&layout=compact&hide_border=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kjagadeeshkumarreddy&layout=compact&hide_border=true&theme=default" alt="Top languages" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Kjagadeeshkumarreddy&hide_border=true&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com/?user=Kjagadeeshkumarreddy&hide_border=true&theme=default" alt="GitHub streak" />
+</picture>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kjagadeeshkumarreddy&hide_border=true&theme=tokyo-night&area=true" alt="Contribution graph" />
 
 </div>
 
 ---
 
-## 📊 CONTRIBUTION HEATMAP
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Handshake.png" width="32" /> Let's connect
 
 <div align="center">
 
-![](https://github-readme-activity-graph.vercel.app/graph?username=Kjagadeeshkumarreddy&theme=neon&bg_color=0a0e27&color=00FF88&line=FF00FF&point=00FF88&hide_border=true)
+I am always interested in **collaborations, open-source work, and meaningful product ideas**.
 
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jagadeesh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jagadeesh71/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-silk-ten-56.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jagadeeshreddykonda55@gmail.com)
 
----
+<br />
 
-## 🔥 CONTRIBUTION STREAK
+⭐ If one of my projects helped you, consider starring it.
+🔔 Follow my GitHub for new builds and experiments.
 
-<div align="center">
-
-![](https://streak-stats.demolab.com/?user=Kjagadeeshkumarreddy&theme=neon&hide_border=true&background=0a0e27&ring=FF00FF&currStreakLabel=00FF88&fire=FF00FF)
-
-</div>
-
----
-
-## 🌟 FEATURED PROJECTS
-
-<div align="center">
-
-### ⭐ SHOWCASE YOUR BEST WORK
-
-</div>
-
-<div align="center">
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <h3>🌐 MEETFLOW</h3>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript"/>
-      <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react"/>
-      <p><i>Seamless Team Collaboration Platform</i></p>
-      <a href="https://github.com/Kjagadeeshkumarreddy/meetflow">
-        <img src="https://img.shields.io/badge/→_VIEW_PROJECT-00FF88?style=for-the-badge&logoColor=black" alt="View">
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <h3>📋 TASK MANAGER</h3>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript"/>
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb"/>
-      <p><i>Role-Based Project Management</i></p>
-      <a href="https://github.com/Kjagadeeshkumarreddy/Team-Task-Manager">
-        <img src="https://img.shields.io/badge/→_VIEW_PROJECT-00FF88?style=for-the-badge" alt="View">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <h3>🤖 AI CHATBOT</h3>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python"/>
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit"/>
-      <p><i>Smart Conversational AI with Memory</i></p>
-      <a href="https://github.com/Kjagadeeshkumarreddy/chatbot-with-history">
-        <img src="https://img.shields.io/badge/→_VIEW_PROJECT-00FF88?style=for-the-badge" alt="View">
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <h3>🔍 RAG SYSTEM</h3>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python"/>
-      <img src="https://img.shields.io/badge/NLP-FF9800?style=for-the-badge"/>
-      <p><i>Advanced Knowledge Extraction Engine</i></p>
-      <a href="https://github.com/Kjagadeeshkumarreddy/ask-about-any-website-rag-project">
-        <img src="https://img.shields.io/badge/→_VIEW_PROJECT-00FF88?style=for-the-badge" alt="View">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <h3>🧠 ML PIPELINE</h3>
-      <img src="https://img.shields.io/badge/Jupyter-F37726?style=for-the-badge&logo=jupyter"/>
-      <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge"/>
-      <p><i>Complete End-to-End ML Project</i></p>
-      <a href="https://github.com/Kjagadeeshkumarreddy/mlproject">
-        <img src="https://img.shields.io/badge/→_VIEW_PROJECT-00FF88?style=for-the-badge" alt="View">
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <h3>🌲 FIRE PREDICTION</h3>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python"/>
-      <img src="https://img.shields.io/badge/Analytics-FF6B6B?style=for-the-badge"/>
-      <p><i>Linear Regression Prediction Model</i></p>
-      <a href="https://github.com/Kjagadeeshkumarreddy/predictForestFires">
-        <img src="https://img.shields.io/badge/→_VIEW_PROJECT-00FF88?style=for-the-badge" alt="View">
-      </a>
-    </td>
-  </tr>
-</table>
-
-</div>
-
----
-
-## 📈 QUICK OVERVIEW
-
-<div align="center">
-
-| 🎯 Metric | 📊 Value |
-|:---:|:---:|
-| 🔗 **Total Repos** | 20+ |
-| ⭐ **Languages** | 6+ |
-| 🛠️ **Frameworks** | 8+ |
-| 🤖 **ML Projects** | 5+ |
-| 💻 **Web Projects** | 10+ |
-| 👥 **Contributions** | 200+ |
-
-</div>
-
----
-
-## 🎬 PROJECTS BY CATEGORY
-
-<div align="center">
-
-### 🌍 WEB DEVELOPMENT
-```
-✓ Meetflow              - Collaboration Platform
-✓ Team Task Manager     - Project Management  
-✓ Post Generator        - Content Creator
-✓ Currency Converter    - Utility Tool
-✓ Todo Application      - Task Manager
-```
-
-### 🤖 AI & MACHINE LEARNING  
-```
-✓ ChatBot with History  - Conversational AI
-✓ RAG System            - Knowledge Extractor
-✓ ML End-to-End         - Full ML Pipeline
-✓ Forest Fire Predict   - Predictive Model
-✓ Data Analysis         - Statistical Analysis
-```
-
-### 🎮 GAMES & UTILITIES
-```
-✓ Rock Paper Scissors   - Game
-✓ QR Code Generator     - Tool
-✓ Color Generator       - Utility
-✓ Online Store Demo     - E-commerce
-✓ DSA Projects          - Algorithms
-```
-
-</div>
-
----
-
-## 💡 CURRENT FOCUS
-
-<div align="center">
-
-```
-🔥 Building Next-Gen AI Applications
-🚀 Exploring Advanced ML Architectures
-📊 Data-Driven Decision Systems
-🌐 Scalable Web Solutions
-💻 Cloud & DevOps Integration
-```
-
-</div>
-
----
-
-## 🎓 CONTINUOUS LEARNING
-
-<div align="center">
-
-```yaml
-Currently Learning:
-  - Advanced Deep Learning
-  - Cloud Architecture (AWS/GCP)
-  - Microservices & DevOps
-  - Large Language Models
-  - Full Stack Deployment
-
-Goals for 2026:
-  - Master LLM Fine-tuning
-  - Contribute to Major OSS
-  - Build Production ML Systems
-  - Reach 1000+ GitHub Stars
-  - Write Technical Articles
-```
-
-</div>
-
----
-
-## 🌐 CONNECT & COLLABORATE
-
-<div align="center">
-
-<a href="https://github.com/Kjagadeeshkumarreddy">
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-
-<a href="https://www.linkedin.com/in/jagadeesh71/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-
-<a href="mailto:jagadeeshreddykonda55@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-</a>
-
-<a href="https://portfolio-silk-ten-56.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
-</a>
-
-</div>
-
----
-
-## 📝 RANDOM DEV QUOTES
-
-<div align="center">
-
-> "Code is like humor. When you have to explain it, it's bad." - Cory House
-
-> "The best code is no code at all." - Jeff Atwood
-
-> "Make it work, make it right, make it fast—in that order." - Kent Beck
-
-</div>
-
----
-
-## 🎁 SUPPORT MY WORK
-
-<div align="center">
-
-**If you find my projects helpful or inspiring:**
-
-⭐ **Star** my repositories  
-🔗 **Follow** for updates  
-🤝 **Collaborate** on open source  
-💬 **Share** feedback & suggestions  
-
-</div>
-
----
-
-<div align="center">
-
-### 📊 PROFILE VIEWS
-
-![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=Kjagadeeshkumarreddy.Kjagadeeshkumarreddy&left_color=00FF88&right_color=FF00FF)
-
-</div>
-
----
-
-<div align="center">
-
-### 🚀 FINAL MESSAGE
-
-```
-╔════════════════════════════════════════════════════════════╗
-║                                                            ║
-║  Thanks for visiting my profile! 👋                       ║
-║                                                            ║
-║  Let's connect and build something amazing together 🎯    ║
-║                                                            ║
-║  "The only way to predict the future is to invent it"     ║
-║  - Alan Kay                                               ║
-║                                                            ║
-╚════════════════════════════════════════════════════════════╝
-```
-
-**Made with 💚 by Kjagadeesh Kumar Reddy**  
-*Last Updated: June 2026 | Always Evolving 🚀*
+<img src="https://visitor-badge.laobi.icu/badge?page_id=Kjagadeeshkumarreddy.Kjagadeeshkumarreddy&left_color=8B5CF6&right_color=06B6D4" alt="Profile visitors" />
 
 </div>
